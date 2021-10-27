@@ -13,7 +13,7 @@ Tryk på _Administrér og Installér Plugins..._
 Tryk på indstillinger icon til venstre side:
 ![](https://github.com/archaeodav/felttegn/blob/master/docs/screenshots/plugin_menu_settings.png?raw=true)
 
-Tjek at de er flybene på _Vis også eksperimentelle plugins _
+Tjek at de er flybene på _Vis også eksperimentelle plugins_
 ![](https://github.com/archaeodav/felttegn/blob/master/docs/screenshots/plugin_menu_settings_experimental.png?raw=true)
 
 Nu søge efter FeltTegn i søgelinje på toppen og tryk på _Installér plugin_ i nederst til højre:
