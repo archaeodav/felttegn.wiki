@@ -20,7 +20,7 @@ Nu søge efter FeltTegn i søgelinje på toppen og tryk på _Installér plugin_ 
 ![](https://github.com/archaeodav/felttegn/blob/master/docs/screenshots/plugin_menu_ft.png?raw=true)
 
 ## Fra zip fil
-Hvis du vil have en version fra denne GitHub, første findes og hentes zip-filen [herfra](https://github.com/archaeodav/felttegn/releases)
+Hvis du vil have en version fra denne GitHub at er ikke på QGIS plugin repository, første findes og hentes zip-filen [herfra](https://github.com/archaeodav/felttegn/releases)
 
 Gå til plugin menu ligesom ovenfor. Findes _Installér fra zip_ til venstre side:
 ![](https://github.com/archaeodav/felttegn/blob/master/docs/screenshots/fra_zip.png?raw=true)
