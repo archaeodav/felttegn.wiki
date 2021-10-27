@@ -5,13 +5,36 @@ Denne side vil have grundlæggende instruktioner til brug
 Du kan findes icon på værktøjslinje:
 ![](https://github.com/archaeodav/felttegn/blob/master/docs/screenshots/felt_tegn_icon.png?raw=true)
 
-Ellers findes FeltTegn i _Plugins_ menu:
+Eller findes FeltTegn i _Plugins_ menu:
 ![](https://github.com/archaeodav/felttegn/blob/master/docs/screenshots/felt_tegn_menu.png?raw=true)
 
 # Brugergrænseflade
 ![](https://github.com/archaeodav/felttegn/blob/master/docs/screenshots/interface.png?raw=true)
 
-## Tilføje data
+## Input-fil
+Her kan du vælge csv- eller tekstfiler til input (bemærk - du kan vælge flere filer).
 
+## Koordinatsystem
+Her kan du vælge koordinatsystem at du skal bruges. Standard er ETRS89 UTM zone 32N, der gælder for de fleste museer i Danmark, men hvis du arbejder i Bornholm, Østsjælland eller uden for Danmark kan du ændre dette.
 
-## Resultat 
+## Destinationsmappe 
+Her kan du vælge hvor data skal gemmes
+
+## Opmålt af
+Navn eller initialer af opmåler
+
+## Dato
+Her kan du indstille datoen opmålinger blev gennemført. Standard er dagens dato.
+
+## Indstillinger 
+### Eksportér til...
+Her du kan vælg hvilken eksport filformat. Vi anbefeles GeoPackage eller Shapefile
+
+### Tilføj til nuværende project?
+Tilføj datoen til det åbne QGIS-projekt? 
+
+### Opret kotefil med alle punkter
+Generer en punktfil med alle mål?
+
+# Resultat 
+
