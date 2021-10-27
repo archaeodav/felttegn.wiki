@@ -37,6 +37,7 @@ Tilføj datoen til det åbne QGIS-projekt?
 Generer en punktfil med alle mål?
 
 ## Eksempel 
+![](https://github.com/archaeodav/felttegn/blob/master/docs/screenshots/example2.png?raw=true)
 
 
 
