@@ -25,6 +25,9 @@ Hvis du vil have en version fra denne GitHub, første findes og hentes zip-filen
 Gå til plugin menu ligesom ovenfor. Findes _Installér fra zip_ til venstre side:
 ![](https://github.com/archaeodav/felttegn/blob/master/docs/screenshots/fra_zip.png?raw=true)
 
+Nu findes din zip-file og tryk _Installér plugin_
+![](https://github.com/archaeodav/felttegn/blob/master/docs/screenshots/fra_zip2.png?raw=true)
+
 
 
 
