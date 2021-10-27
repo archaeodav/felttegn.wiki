@@ -44,7 +44,7 @@ Generer en punktfil med alle mål?
 
 ## Fejl lag
 ![](https://github.com/archaeodav/felttegn/blob/master/docs/screenshots/fejl.png?raw=true)
-
+![](https://github.com/archaeodav/felttegn/blob/master/docs/screenshots/fejl_geometry.png?raw=true)
 ![](https://github.com/archaeodav/felttegn/blob/master/docs/screenshots/fejl_amla%C3%A6g.png?raw=true)
 
 
