@@ -39,8 +39,15 @@ Generer en punktfil med alle mål?
 ## Eksempel 
 ![](https://github.com/archaeodav/felttegn/blob/master/docs/screenshots/example2.png?raw=true)
 
-
-
 # Resultat 
 ![](https://github.com/archaeodav/felttegn/blob/master/docs/screenshots/example_data.png?raw=true)
+
+## Fejl lag
+![](https://github.com/archaeodav/felttegn/blob/master/docs/screenshots/fejl.png?raw=true)
+
+![](https://github.com/archaeodav/felttegn/blob/master/docs/screenshots/fejl_amla%C3%A6g.png?raw=true)
+
+
+
+
 
