@@ -41,9 +41,14 @@ Generer en punktfil med alle mål?
 
 # Resultat 
 ![](https://github.com/archaeodav/felttegn/blob/master/docs/screenshots/example_data.png?raw=true)
+Nu hver ompålings type i tekstfil har en lag i QGIS. Hvis de er fejl i denne lag det også generes en fejl lag
 
 ## Fejl lag
 ![](https://github.com/archaeodav/felttegn/blob/master/docs/screenshots/fejl.png?raw=true)
+Denne fejl lag indeholder kun objekter at har fejl fra hver lag. Hvis de er ikke fejl de er intet fejl lag. De er tre forskellige fejl type:
+1. Null identitet. Hvis Objecter her ikke en identifikator (f.eks anlægsnummer) sådan generes en fejl.
+2. Dublet identifikator. Hvis identifikator er ikke unikt (igen, f.eks anlægsnummer) det er også en fejl
+3. Geometri fejl. Problemer med anlægs geometri- 
 ![](https://github.com/archaeodav/felttegn/blob/master/docs/screenshots/fejl_geometry.png?raw=true)
 ![](https://github.com/archaeodav/felttegn/blob/master/docs/screenshots/fejl_amla%C3%A6g.png?raw=true)
 
