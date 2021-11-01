@@ -10,6 +10,14 @@ Findes Plugin menu i top værktøjslinje:
 Tryk på _Administrér og Installér Plugins..._
 ![](https://github.com/archaeodav/felttegn/blob/master/docs/screenshots/plugin_menu2.png?raw=true)
 
+### Stabil Version
+
+Søge efter FeltTegn i søgelinje på toppen og tryk på _Installér plugin_ i nederst til højre:
+![](https://github.com/archaeodav/felttegn/blob/master/docs/screenshots/plugin_menu_ft.png?raw=true)
+
+### Eksperimentalle version
+Denne eksperimentalle version er de senest, men nogle gange de er ikke bliver testet så meget som stabil versioner. 
+
 Tryk på indstillinger icon til venstre side:
 ![](https://github.com/archaeodav/felttegn/blob/master/docs/screenshots/plugin_menu_settings.png?raw=true)
 
